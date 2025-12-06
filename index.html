@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notification Clicker</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="toolbox-cont">
+      <div class="brand-section">
+        <h1 class="brand-title">
+          <i class="fas fa-bell"></i>
+          NotifyMe
+        </h1>
+      </div>
+    </div>
+
+    <div class="main-cont">
+      <div class="card-cont">
+        <div class="card-header">
+            <div class="icon-circle">
+                <i class="fa-solid fa-comment-dots"></i>
+            </div>
+            <h2>Browser Notifications</h2>
+            <p>Enter a message and click send to test.</p>
+        </div>
+
+        <div class="input-section">
+            <input type="text" class="msg-input" placeholder="Type your message here..." />
+        </div>
+
+        <div class="action-area">
+            <div class="send-btn action-btn" title="Send Test">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span class="btn-text">Send Notification</span>
+            </div>
+        </div>
+        
+        <div class="status-msg">
+            Current Status: <span id="perm-status">Default</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
